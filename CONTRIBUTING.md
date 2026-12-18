@@ -4,9 +4,11 @@ Michelle sets up the shared repository, pushes the baseline and invites Maxine a
 
 ## Start your own work
 
-Clone the shared repository using its GitHub clone URL. In the repository root, check your identity and start from current main. Replace YOUR-BRANCH with your assigned name in the [tracker](docs/contributions.md).
+Accept the repository invitation in your own GitHub account. Clone the shared repository. In the repository root, check your identity and start from current main. Replace YOUR-BRANCH with your assigned name in the [tracker](docs/contributions.md).
 
 ```sh
+git clone https://github.com/MichelleDevasia/AI-100-PS-095.git
+cd AI-100-PS-095
 git config user.name
 git config user.email
 git switch main
